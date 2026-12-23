@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch: Your Job Has Grown. Now What? | Underpaid No More</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --burgundy: #8B2847;
+    --burgundy-deep: #6B1F3A;
+    --teal: #3D8B7B;
+    --pink: #F4E4EC;
+    --pink-mid: #F2C4D6;
+    --pink-line: #E8CBD7;
+    --pink-outline: #D9B3C3;
+    --ink: #2C2C2C;
+    --ink-soft: #4A3D43;
+    --white: #FFFFFF;
+    --head: "Montserrat", "Segoe UI", Arial, sans-serif;
+    --body: "Lora", Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--white); line-height: 1.65; font-size: 18px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  .narrow { max-width: 720px; }
+  h1, h2, h3, .btn, .pill, .price { font-family: var(--head); }
+  p { margin: 0 0 16px; }
+
+  .top { background: var(--burgundy); color: var(--white); padding: 22px 0 120px; text-align: center; }
+  .logo-card { display: inline-block; background: #F6F1E7; border-radius: 16px; padding: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+  .logo-card img { display: block; width: 96px; height: 96px; object-fit: cover; }
+  .pill { display: inline-block; border: 1.5px solid rgba(255,255,255,0.7); border-radius: 999px; padding: 5px 14px; font-size: 14px; font-weight: 600; margin: 16px 0 12px; }
+  .top h1 { font-size: clamp(28px, 6vw, 44px); line-height: 1.15; margin: 0 0 10px; font-weight: 800; }
+  .top h1 span { color: var(--pink-mid); }
+  .top p { color: var(--pink); margin: 0; font-size: 19px; }
+
+  .video-wrap { margin-top: -96px; }
+  .video { position: relative; width: 100%; padding-top: 56.25%; background: var(--burgundy-deep); border-radius: 14px; overflow: hidden; border: 4px solid var(--white); }
+  .video iframe, .video .soon { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .soon { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--white); padding: 24px; background: var(--burgundy-deep); }
+  .soon b { font-family: var(--head); font-size: clamp(20px, 4vw, 28px); margin-bottom: 8px; }
+  .soon span { color: var(--pink); font-size: 17px; max-width: 460px; }
+  .tips { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: center; font-size: 15px; color: var(--ink-soft); margin: 14px 0 0; padding: 0; list-style: none; }
+  .tips li::before { content: "\2713  "; color: var(--teal); font-weight: 700; }
+
+  section { padding: 40px 0; }
+  .note { background: var(--pink); border-radius: 14px; padding: 18px 22px; text-align: center; }
+  .note b { font-family: var(--head); color: var(--burgundy); }
+
+  .offer { border: 2px solid var(--burgundy); border-radius: 18px; overflow: hidden; }
+  .offer-head { background: var(--burgundy); color: var(--white); padding: 22px 24px; }
+  .offer-head .pill { margin: 0 0 10px; }
+  .offer-head h2 { margin: 0; font-size: clamp(24px, 5vw, 32px); line-height: 1.2; }
+  .offer-body { padding: 24px; }
+  .offer-body h3 { font-size: 19px; color: var(--burgundy); margin: 0 0 10px; }
+  .ticks { list-style: none; padding: 0; margin: 0 0 18px; }
+  .ticks li { padding: 10px 0 10px 36px; border-bottom: 1px solid var(--pink-line); position: relative; }
+  .ticks li:last-child { border-bottom: none; }
+  .ticks li::before { content: "\2713"; position: absolute; left: 0; top: 11px; width: 24px; height: 24px; border-radius: 50%; background: var(--teal); color: var(--white); font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; font-family: var(--head); }
+  .ticks b { font-family: var(--head); font-weight: 700; }
+  .bonus { background: var(--pink); border-radius: 12px; padding: 16px 18px; margin: 6px 0 20px; }
+  .bonus b { font-family: var(--head); color: var(--burgundy); }
+  .buy { text-align: center; }
+  .price { font-size: 40px; font-weight: 800; color: var(--burgundy); line-height: 1; margin-bottom: 4px; }
+  .price-note { font-size: 15px; color: var(--ink-soft); margin-bottom: 16px; }
+  .btn { display: inline-block; background: var(--burgundy); color: var(--white); text-decoration: none; font-weight: 800; font-size: 19px; padding: 17px 32px; border-radius: 10px; }
+  .btn:hover, .btn:focus { background: var(--burgundy-deep); }
+  .btn.outline { background: var(--white); color: var(--burgundy); border: 2px solid var(--burgundy); font-size: 17px; padding: 14px 26px; }
+  .btn.outline:hover, .btn.outline:focus { background: var(--pink); }
+  .btn:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+
+  .stack { list-style: none; padding: 0; margin: 0 0 20px; }
+  .stack li { display: flex; justify-content: space-between; align-items: center; gap: 14px; background: #EEF5F3; border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+  .stack b { font-family: var(--head); display: block; font-size: 17px; }
+  .stack span { font-size: 15px; color: var(--ink-soft); }
+  .stack .val { text-align: right; font-family: var(--head); white-space: nowrap; }
+  .stack s { color: var(--ink-soft); display: block; font-size: 16px; text-decoration-color: #C0392B; text-decoration-thickness: 2px; }
+  .stack em { font-style: normal; font-weight: 800; color: var(--teal); font-size: 17px; text-transform: uppercase; }
+  .stack .total b { font-size: 21px; }
+  .stack .total s { font-size: 21px; font-weight: 800; color: var(--teal); }
+  .price-box { background: var(--burgundy); color: var(--white); border-radius: 14px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; font-family: var(--head); }
+  .price-box span { font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; font-size: 15px; }
+  .price-box strong { font-size: 40px; font-weight: 800; color: #F4E45E; line-height: 1; }
+  .offer-flag { display: none; text-align: center; margin: 16px 0 0; }
+  .offer-flag.show { display: block; }
+  .offer-flag a { font-family: var(--head); font-weight: 700; color: var(--burgundy); text-decoration: none; background: var(--pink); border: 1.5px solid var(--pink-outline); border-radius: 999px; padding: 10px 20px; display: inline-block; }
+  #offerArea:not([hidden]) { animation: fadein .6s ease; }
+  @keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { #offerArea:not([hidden]) { animation: none; } }
+  .unsure { text-align: center; }
+  .unsure h2 { font-size: 26px; color: var(--burgundy); margin: 0 0 10px; }
+
+  footer { text-align: center; padding: 30px 20px; font-size: 15px; color: var(--ink-soft); border-top: 1px solid var(--pink-line); }
+  footer a { color: var(--burgundy); }
+  footer .disclaimer { font-size: 13px; max-width: 640px; margin: 14px auto 0; }
+
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    .top { padding-bottom: 90px; }
+    .video-wrap { margin-top: -70px; }
+    .offer-body, .offer-head { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <span class="logo-card"><img src="https://darlene-conscious.github.io/Underpaid-No-More/Underpaid%20No%20More_Logo.png" alt="Underpaid No More"></span>
+    <br><span class="pill">Free webinar &middot; 60 minutes</span>
+    <h1>Your job has grown.<br><span>Now what?</span></h1>
+    <p>You're in. Grab a cuppa, find a quiet spot, and press play.</p>
+  </div>
+</div>
+
+<div class="wrap video-wrap">
+  <div class="video">
+    <!-- ============================================================
+         WHEN YOUR VIDEO IS ON VIMEO:
+         1. In Vimeo, open the video, click Share, then copy the Embed code.
+         2. Delete the whole <div class="soon"> ... </div> block below.
+         3. Paste the Vimeo embed code in its place.
+         4. If Vimeo's code starts with <div style="padding:56.25%...">,
+            copy only the <iframe ...></iframe> part from inside it.
+         ============================================================ -->
+    <div class="soon">
+      <b>The webinar is almost ready</b>
+      <span>Thanks for signing up! The video will be here very soon, and I'll email you the moment it's ready to watch.</span>
+    </div>
+  </div>
+  <p class="offer-flag" id="offerFlag"><a href="#kit">See the special webinar offer &darr;</a></p>
+  <ul class="tips">
+    <li>About 60 minutes</li>
+    <li>Have your position description handy</li>
+    <li>A pen and paper help</li>
+  </ul>
+</div>
+
+<section>
+  <div class="wrap narrow">
+    <div class="note">
+      <b>No need to take notes.</b> Your summary is on its way to your inbox, along with this link, so you can come back and watch any time.
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE OFFER STAYS HIDDEN UNTIL THE VIDEO REACHES YOUR PITCH.
+     Set the minute your pitch starts in REVEAL_AT_MINUTES, in the
+     script at the bottom of this page.
+     ============================================================ -->
+<div id="offerArea" hidden>
+<section style="padding-top:0;">
+  <div class="wrap narrow">
+    <div class="offer" id="kit">
+      <div class="offer-head">
+        <span class="pill">Special webinar offer</span>
+        <h2>The Fair Pay Negotiation Kit, plus support from me</h2>
+      </div>
+      <div class="offer-body">
+        <p>Everything you need to update your position description and ask for a review, calmly and with confidence, plus a one-on-one call to get you ready before you ask, fortnightly group coaching so you're never doing this alone, and my new book.</p>
+        <ul class="stack">
+          <li><div><b>Fair Pay Negotiation Kit</b><span>Guides, Decoder, templates and scripts</span></div><div class="val"><s>$97.00</s><em>25% off</em></div></li>
+          <li><div><b>&frac12;-hour Discovery Call</b><span>Talk through your situation with me</span></div><div class="val"><em>Free</em></div></li>
+          <li><div><b>1-hour Coaching Call</b><span>Prepare for your review, one on one</span></div><div class="val"><s>$190.00</s><em>Free</em></div></li>
+          <li><div><b>Group Coaching Calls</b><span>40 minutes, every fortnight, live on Zoom</span></div><div class="val"><em>Free</em></div></li>
+          <li><div><b>My new book</b><span>Why You Have To Work Twice As Hard To Earn Half As Much</span></div><div class="val"><s>$30.00</s><em>Free</em></div></li>
+          <li class="total"><div><b>Total value</b></div><div class="val"><s>$317.00</s></div></li>
+        </ul>
+        <div class="buy">
+          <div class="price-box"><span>Special webinar price</span><strong>$72.75</strong></div>
+          <div class="price-note">Instant digital download &middot; Secure checkout with Stripe</div>
+          <!-- KIT BUTTON: Stripe payment link for $72.75. -->
+          <a class="btn" href="https://buy.stripe.com/eVqcN45Mh1z3bvidPpcjS05">Get the Kit for $72.75</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="unsure" style="padding-top:0;">
+  <div class="wrap narrow">
+    <h2>Not sure if the Kit is right for you?</h2>
+    <p>Book your free, no-pressure 30-minute call first. We'll talk through your situation before you spend a cent. If you don't need anything from me, I'll tell you.</p>
+    <!-- DISCOVERY CALL BUTTON: Cal.com Free Discovery Call link. -->
+    <a class="btn outline" href="https://cal.com/underpaid-no-more-gfvvey/discoverycall" target="_blank" rel="noopener">Book a free discovery call</a>
+  </div>
+</section>
+</div>
+
+<footer>
+  <p>
+    <a href="https://www.instagram.com/underpaid.no.more/" target="_blank" rel="noopener">Instagram</a> &middot;
+    <a href="https://www.facebook.com/profile.php?id=61583650460751" target="_blank" rel="noopener">Facebook</a> &middot;
+    <a href="mailto:darlene.underpaidnomore@gmail.com">darlene.underpaidnomore@gmail.com</a>
+  </p>
+  <p>&copy; 2026 Underpaid No More</p>
+  <p class="disclaimer">This webinar gives general information for Australian employees. It isn't legal, financial or employment advice. For official information on pay rates, awards and classifications, visit the Fair Work Ombudsman at <a href="https://www.fairwork.gov.au" target="_blank" rel="noopener">fairwork.gov.au</a>.</p>
+</footer>
+
+
+<script>
+/* ============================================================
+   WHEN SHOULD THE OFFER APPEAR?
+   Change 45 to the minute your pitch starts in the video.
+   ============================================================ */
+var REVEAL_AT_MINUTES = 45;
+
+(function () {
+  var KEY = 'unm_webinar_offer_seen';
+  var area = document.getElementById('offerArea');
+  var flag = document.getElementById('offerFlag');
+  var shown = false;
+
+  function remember() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  function seenBefore() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
+
+  function reveal(save) {
+    if (shown) return;
+    shown = true;
+    area.hidden = false;
+    flag.classList.add('show');
+    if (save) remember();
+  }
+
+  /* Emails can link straight to the offer with Webinar-Watch.html?offer=1#kit */
+  var wantsOffer = /[?&]offer=1/.test(window.location.search);
+  if (wantsOffer || seenBefore()) {
+    reveal(true);
+    if (wantsOffer && window.location.hash === '#kit') {
+      setTimeout(function () { var k = document.getElementById('kit'); if (k) k.scrollIntoView(); }, 50);
+    }
+    return;
+  }
+
+  var iframe = document.querySelector('.video iframe');
+  if (!iframe) return; /* No video yet: keep the offer hidden. */
+
+  var tag = document.createElement('script');
+  tag.src = 'https://player.vimeo.com/api/player.js';
+  tag.onload = function () {
+    try {
+      var player = new Vimeo.Player(iframe);
+      player.on('timeupdate', function (d) {
+        if (d.seconds >= REVEAL_AT_MINUTES * 60) reveal(true);
+      });
+    } catch (e) { reveal(false); }
+  };
+  tag.onerror = function () { reveal(false); }; /* If Vimeo can't be reached, never hide the offer. */
+  document.head.appendChild(tag);
+})();
+</script>
+</body>
+</html>
